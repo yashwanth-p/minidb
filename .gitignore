@@ -1,0 +1,7 @@
+target/
+out/
+.idea/
+*.iml
+.DS_Store
+# the book is copyrighted: keep it out of the repository
+*.pdf
